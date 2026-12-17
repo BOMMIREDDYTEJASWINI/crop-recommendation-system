@@ -1,0 +1,430 @@
+
+/* ==============================
+   SMARTAGRO - MAIN STYLESHEET
+============================== */
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f7f1;
+    color: #26382c;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ==============================
+   NAVBAR
+============================== */
+
+.navbar {
+    background: #124b2c;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+.navbar h2 {
+    font-size: 27px;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #facc15;
+}
+
+/* ==============================
+   HERO SECTION
+============================== */
+
+.hero {
+    min-height: 420px;
+    background: linear-gradient(120deg, #103e26, #25864b);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 19px;
+    max-width: 700px;
+    margin-bottom: 25px;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.btn {
+    display: inline-block;
+    background: #facc15;
+    color: #173b25;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #eab308;
+    transform: translateY(-2px);
+}
+
+.submit-btn {
+    margin-top: 25px;
+}
+
+/* ==============================
+   FEATURES SECTION
+============================== */
+
+.features {
+    padding: 55px 7%;
+    text-align: center;
+}
+
+.features h2 {
+    color: #14532d;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+    color: #166534;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.card p {
+    color: #596b5e;
+}
+
+/* ==============================
+   ABOUT / GENERAL CONTENT
+============================== */
+
+.page-content {
+    max-width: 1000px;
+    margin: 45px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.page-content h1 {
+    color: #14532d;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.page-content h2 {
+    color: #166534;
+    margin: 20px 0 10px;
+}
+
+.page-content p {
+    color: #52665a;
+    margin-bottom: 15px;
+}
+
+/* ==============================
+   PREDICTION SECTION
+============================== */
+
+.prediction-section {
+    max-width: 900px;
+    margin: 45px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.prediction-section h1 {
+    color: #14532d;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.prediction-section > p {
+    color: #647568;
+    margin-bottom: 30px;
+}
+
+/* Form Grid */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    text-align: left;
+}
+
+.form-grid div {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-grid label {
+    font-weight: bold;
+    color: #245333;
+    margin-bottom: 8px;
+}
+
+.form-grid input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbdccf;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    background: #fbfefb;
+    transition: 0.3s;
+}
+
+.form-grid input:focus {
+    border-color: #15803d;
+    box-shadow: 0 0 5px rgba(21,128,61,0.2);
+}
+
+/* ==============================
+   PREDICTION RESULT
+============================== */
+
+.result-box {
+    margin-top: 35px;
+    padding: 30px;
+    background: #f0fdf4;
+    border: 1px solid #a7d8b5;
+    border-left: 6px solid #15803d;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.result-box h2 {
+    color: #14532d;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.result-box h1 {
+    color: #15803d;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.result-box p {
+    color: #52665a;
+    line-height: 1.7;
+}
+
+/* Crop Image */
+
+.crop-image {
+    width: 300px;
+    max-width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* Crop Details */
+
+.crop-details {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.crop-details h3 {
+    color: #166534;
+    margin: 15px 0 10px;
+}
+
+.crop-details p {
+    color: #52665a;
+    line-height: 1.7;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    background: #124b2c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 45px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px;
+    }
+
+    .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .prediction-section {
+        margin: 25px 15px;
+        padding: 22px;
+    }
+
+    .page-content {
+        margin: 25px 15px;
+        padding: 22px;
+    }
+
+    .result-box h1 {
+        font-size: 30px;
+    }
+}
+
+@media print {
+    .navbar,
+    footer,
+    form,
+    .result-box .btn {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .result-box {
+        box-shadow: none;
+    }
+}
+
+.crop-image-container {
+    text-align: center;
+    margin: 20px auto;
+}
+
+.crop-image {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+    margin: auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Bottom Banner */
+.bottom-banner {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f0f8f0;
+}
+
+.bottom-banner h2 {
+    text-align: center;
+    color: #14532d;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.bottom-banner p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.bottom-banner .btn {
+    display: inline-block;
+}

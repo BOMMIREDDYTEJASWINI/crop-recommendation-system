@@ -1,0 +1,84 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Crop Recommendation</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>🌱 SmartAgro</h2>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/about/">About</a>
+            <a href="/prediction/">Prediction</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="tag">SMART AGRICULTURE SYSTEM</span>
+
+        <h1>Grow Smarter with<br>
+        <span>Smart Crop Recommendation</span></h1>
+
+        <p>
+            Discover the best crops for your soil and climate.
+            Use Machine Learning to make smarter farming decisions.
+        </p>
+
+        <a href="/prediction/" class="btn">
+            Get Crop Recommendation →
+        </a>
+    </div>
+</section>
+
+<section class="features">
+    <h2>Why Choose SmartAgro?</h2>
+    <p class="subtitle">
+        Technology that helps farmers make better decisions.
+    </p>
+
+    <div class="card-container">
+
+        <div class="card">
+            <div class="icon">🌾</div>
+            <h3>Crop Prediction</h3>
+            <p>Find the most suitable crop based on soil nutrients.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌤️</div>
+            <h3>Weather Analysis</h3>
+            <p>Analyze temperature, humidity and rainfall.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🤖</div>
+            <h3>Machine Learning</h3>
+            <p>Get intelligent crop recommendations using ML.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="bottom-banner" style="text-align: center; width: 100%; padding: 60px 20px; box-sizing: border-box;">
+    <h2 style="text-align: center; width: 100%;">Make Your Farming Smarter!</h2>
+    <p style="text-align: center;">Start your crop prediction journey today.</p>
+    <a href="/prediction/" class="btn">Predict Now</a>
+</section>
+
+
+<footer>
+    <p>© 2026 SmartAgro | Crop Recommendation System</p>
+</footer>
+
+</body>
+</html>

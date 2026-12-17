@@ -1,0 +1,55 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About - SmartAgro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<nav class="navbar">
+    <h2>🌱 SmartAgro</h2>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/prediction/">Prediction</a>
+    </div>
+</nav>
+
+<section class="page-content">
+    <h1>About Our Project</h1>
+
+    <p>
+        Crop Recommendation System is a Machine Learning based
+        agriculture application designed to help farmers
+        select suitable crops based on soil and environmental
+        conditions.
+    </p>
+
+    <h2>Our Objective</h2>
+    <p>
+        To recommend suitable crops using Nitrogen, Phosphorus,
+        Potassium, Temperature, Humidity, pH and Rainfall values.
+    </p>
+
+    <h2>Technologies Used</h2>
+    <div class="tech-list">
+        <span>Python</span>
+        <span>Django</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Machine Learning</span>
+        <span>Scikit-learn</span>
+    </div>
+
+    <a href="/prediction/" class="btn">Try Prediction</a>
+</section>
+
+<footer>
+    <p>© 2026 SmartAgro</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crop Prediction - SmartAgro</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<nav class="navbar">
+    <h2>SmartAgro 🌱</h2>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/prediction/">Prediction</a>
+    </div>
+</nav>
+
+<section class="prediction-section">
+
+    <h1>🌾 Crop Recommendation</h1>
+    <p>Enter soil and weather details to find the best crop.</p>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <div class="form-grid">
+
+            <div>
+                <label>Nitrogen (N)</label>
+                <input type="number" name="nitrogen"
+                       placeholder="Enter Nitrogen" required>
+            </div>
+
+            <div>
+                <label>Phosphorus (P)</label>
+                <input type="number" name="phosphorus"
+                       placeholder="Enter Phosphorus" required>
+            </div>
+
+            <div>
+                <label>Potassium (K)</label>
+                <input type="number" name="potassium"
+                       placeholder="Enter Potassium" required>
+            </div>
+
+            <div>
+                <label>Temperature (°C)</label>
+                <input type="number" step="any" name="temperature"
+                       placeholder="Enter Temperature" required>
+            </div>
+
+            <div>
+                <label>Humidity (%)</label>
+                <input type="number" step="any" name="humidity"
+                       placeholder="Enter Humidity" required>
+            </div>
+
+            <div>
+                <label>Soil pH</label>
+                <input type="number" step="any" name="ph"
+                       placeholder="Enter Soil pH" required>
+            </div>
+
+            <div>
+                <label>Rainfall (mm)</label>
+                <input type="number" step="any" name="rainfall"
+                       placeholder="Enter Rainfall" required>
+            </div>
+
+        </div>
+
+        <button type="submit" class="btn submit-btn">
+            Predict Crop 🌱
+        </button>
+    </form>
+
+    {% if result %}
+    <div class="result-box">
+
+        <h2>🌱 Recommended Crop</h2>
+
+        <h1>{{ result|title }}</h1>
+
+        <!-- Crop Image Display -->
+        {% if crop_image %}
+        <div class="crop-image-container">
+            <img
+                src="{% static crop_image %}"
+                alt="{{ result|title }}"
+                class="crop-image"
+                onerror="this.alt='Crop image not available'; this.style.display='none';"
+            >
+        </div>
+        {% else %}
+        <p>Crop image not available.</p>
+        {% endif %}
+
+        <p>
+            This crop is recommended based on your soil
+            and weather conditions.
+        </p>
+
+        {% if crop_info %}
+
+        <div class="crop-details">
+
+            <h3>🌾 About This Crop</h3>
+            <p>{{ crop_info.description }}</p>
+
+            <h3>🌱 Growing Tips</h3>
+            <p>{{ crop_info.tips }}</p>
+
+        </div>
+
+        {% endif %}
+
+        <button class="btn" onclick="window.print()">
+            Print Result
+        </button>
+
+    </div>
+    {% endif %}
+
+    {% if error %}
+    <div class="result-box">
+        <h2>{{ error }}</h2>
+    </div>
+    {% endif %}
+
+</section>
+
+<footer>
+    <p>© 2026 SmartAgro | Smart Crop Recommendation System 🌱</p>
+</footer>
+
+</body>
+</html>
